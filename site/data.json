@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-20 17:15:57",
+  "update_time": "2026-12-20 20:41:58",
   "total": 142,
   "provinces": {
     "上海": 4,
@@ -16,7 +16,7 @@
     "江西": 6,
     "河北": 1,
     "河南": 3,
-    "浙江": 22,
+    "浙江": 21,
     "海南": 1,
     "湖北": 5,
     "湖南": 5,
@@ -25,7 +25,7 @@
     "贵州": 3,
     "辽宁": 6,
     "重庆": 6,
-    "陕西": 5
+    "陕西": 6
   },
   "concerts": [
     {
@@ -695,7 +695,7 @@
       "province": "广西",
       "time": "2026.12.31 - 2027.01.01",
       "venue": "广西体育中心主体育场",
-      "price": "¥1657起",
+      "price": "¥1653起",
       "status": "在售",
       "img": "https://img.piaoniu.com/poster/dbd610bddf9d86c5e51f22ecc8489fcf9b0590a2.jpg",
       "artist": "",
@@ -1349,21 +1349,6 @@
       "url": "https://www.piaoniu.com/activity/787860"
     },
     {
-      "id": "pn_790274",
-      "name": "Standby喜单巡演「加更版」杭州站",
-      "city": "杭州",
-      "province": "浙江",
-      "time": "",
-      "venue": "",
-      "price": "¥144起",
-      "status": "在售",
-      "img": "https://img.piaoniu.com/poster/678919aac4e5afc422e09e1b6e848471a9fad120.jpg",
-      "artist": "",
-      "category": "演唱会",
-      "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/790274"
-    },
-    {
       "id": "pn_789118",
       "name": "艾热&amp;王以太「太热爱」2026巡回演唱会",
       "city": "杭州",
@@ -1745,7 +1730,7 @@
       "province": "福建",
       "time": "2027.01.22-01.24",
       "venue": "厦门奥林匹克体育中心-白鹭体育场",
-      "price": "¥652起",
+      "price": "¥649起",
       "status": "在售",
       "img": "https://img.piaoniu.com/poster/03e728c95e092f12db22f1077734e5443ca0342f.jpg",
       "artist": "",
@@ -2112,6 +2097,21 @@
       "category": "演唱会",
       "source": "票牛网",
       "url": "https://www.piaoniu.com/activity/780948"
+    },
+    {
+      "id": "pn_791910",
+      "name": "【给未来的自己】2027跨年演唱会 &amp;倒计时&mdash;&mdash; 此刻将来我们万岁！（西安站）",
+      "city": "西安",
+      "province": "陕西",
+      "time": "2026.12.31 - 2027.01.01",
+      "venue": "Mars艺术展演空间",
+      "price": "¥326起",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/my_file/b46764b3-21f7-4adb-ba98-9d32a15b3ea9.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/791910"
     },
     {
       "id": "pn_776809",
