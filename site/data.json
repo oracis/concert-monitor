@@ -1,29 +1,30 @@
 {
-  "update_time": "2026-12-26 20:21:19",
-  "total": 128,
+  "update_time": "2026-12-26 23:58:38",
+  "total": 132,
   "provinces": {
     "上海": 3,
     "云南": 2,
     "北京": 6,
-    "四川": 10,
+    "四川": 11,
     "天津": 4,
-    "安徽": 3,
+    "安徽": 4,
+    "山东": 2,
     "山西": 1,
     "广东": 15,
     "广西": 4,
-    "江苏": 18,
+    "江苏": 17,
     "江西": 3,
     "河南": 4,
     "浙江": 17,
-    "海南": 2,
+    "海南": 1,
     "湖北": 5,
     "湖南": 4,
     "甘肃": 1,
-    "福建": 6,
-    "贵州": 2,
+    "福建": 7,
+    "贵州": 3,
     "辽宁": 7,
-    "重庆": 5,
-    "陕西": 6
+    "重庆": 6,
+    "陕西": 5
   },
   "concerts": [
     {
@@ -42,21 +43,6 @@
       "url": "https://www.piaoniu.com/activity/789545"
     },
     {
-      "id": "pn_790275",
-      "name": "陈粒「一粒」十周年巡回演唱会",
-      "city": "上海",
-      "province": "上海",
-      "time": "2027.01.09 - 01.10",
-      "venue": "浦发银行东方体育中心体育馆",
-      "price": "¥620起",
-      "status": "在售",
-      "img": "https://img.piaoniu.com/poster/18628ca00ab851baff9f53c8d8e010c825cc3167.jpg",
-      "artist": "",
-      "category": "演唱会",
-      "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/790275"
-    },
-    {
       "id": "pn_788841",
       "name": "梁咏琪LOVE GiGi爱自己巡回演唱会",
       "city": "上海",
@@ -70,6 +56,21 @@
       "category": "演唱会",
       "source": "票牛网",
       "url": "https://www.piaoniu.com/activity/788841"
+    },
+    {
+      "id": "pn_787378",
+      "name": "张杰1982开往「未&middot;LIVE」巡回演唱会-新春场",
+      "city": "上海",
+      "province": "上海",
+      "time": "2027.01.15-01.24",
+      "venue": "上海梅赛德斯-奔驰文化中心(上海世博文化中心)",
+      "price": "",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/poster/727a4a8e029c40f28408fba1ac7939e2741ba779.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/787378"
     },
     {
       "id": "pn_791557",
@@ -177,19 +178,19 @@
       "url": "https://www.piaoniu.com/activity/790122"
     },
     {
-      "id": "pn_791941",
-      "name": "刘德华About Life巡回演唱会北京站",
+      "id": "pn_775228",
+      "name": "About Life 刘德华巡回演唱会",
       "city": "北京",
       "province": "北京",
-      "time": "场次待定",
+      "time": "2027.04.09-04.18",
       "venue": "北京华熙生物&middot;润百颜ECM中心",
-      "price": "¥100起",
+      "price": "",
       "status": "在售",
-      "img": "https://img.piaoniu.com/poster/3c9a49677b131b7988f61c52e3bcb5cbdaac2ada.jpg",
+      "img": "https://img.piaoniu.com/poster/2195d83a888e843828361915933beeba90c96bc1.jpg",
       "artist": "",
       "category": "演唱会",
       "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/791941"
+      "url": "https://www.piaoniu.com/activity/775228"
     },
     {
       "id": "pn_788244",
@@ -282,19 +283,34 @@
       "url": "https://www.piaoniu.com/activity/788955"
     },
     {
-      "id": "pn_792402",
-      "name": "看点音乐 巅峰之夜超级演唱会",
+      "id": "pn_789847",
+      "name": "西班牙弗拉明戈经典舞剧《巴黎圣母院》巡演 成都站",
       "city": "成都",
       "province": "四川",
-      "time": "2027.01.10 19:00",
-      "venue": "兴义市体育中心体育场",
-      "price": "¥329起",
+      "time": "2027.01.23 周六 19:30",
+      "venue": "成都城市音乐厅-歌剧厅",
+      "price": "¥48起",
       "status": "在售",
-      "img": "https://img.piaoniu.com/poster/821f927a209c4c099f72ed19f906e043be6b75bf.jpg",
+      "img": "https://img.piaoniu.com/poster/2b5b10cfe99444fc39861221971023e4373d6fbd.jpg",
       "artist": "",
       "category": "演唱会",
       "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/792402"
+      "url": "https://www.piaoniu.com/activity/789847"
+    },
+    {
+      "id": "pn_792769",
+      "name": "梁咏琪 LOVE GiGi爱自己 演唱会",
+      "city": "成都",
+      "province": "四川",
+      "time": "2027.03.06 19:00",
+      "venue": "成都金融城演艺中心",
+      "price": "¥627起",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/poster/121d7e65992a8aba3bffb34563482e07f760b214.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/792769"
     },
     {
       "id": "pn_791943",
@@ -312,19 +328,19 @@
       "url": "https://www.piaoniu.com/activity/791943"
     },
     {
-      "id": "pn_791764",
-      "name": "檀健次巡回演唱会成都站",
+      "id": "pn_777210",
+      "name": "檀健次巡回演唱会",
       "city": "成都",
       "province": "四川",
-      "time": "场次待定",
-      "venue": "待定",
-      "price": "¥50起",
+      "time": "时间待定",
+      "venue": "场馆待定",
+      "price": "",
       "status": "在售",
-      "img": "https://img.piaoniu.com/poster/cedf36c835aa334e6a5b957b1af40324a2872c6d.jpg",
+      "img": "https://img.piaoniu.com/poster/63d015489ea3b92f76f9318f1c2b53bcd19cdae1.jpg",
       "artist": "",
       "category": "演唱会",
       "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/791764"
+      "url": "https://www.piaoniu.com/activity/777210"
     },
     {
       "id": "pn_790442",
@@ -417,6 +433,21 @@
       "url": "https://www.piaoniu.com/activity/791866"
     },
     {
+      "id": "pn_791864",
+      "name": "【第25小时】跨年演唱会-千禧年起历年金曲串烧&amp;2027跨年倒计时（合肥站）",
+      "city": "合肥",
+      "province": "安徽",
+      "time": "2026.12.31 - 2027.01.01",
+      "venue": "回响之地 &middot; 合肥馆",
+      "price": "¥230起",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/my_file/68db8c8d-3fb2-47c5-a268-b80dfa576437.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/791864"
+    },
+    {
       "id": "pn_790229",
       "name": "蒲熠星《银河系旅行攻略》巡回演唱会",
       "city": "合肥",
@@ -447,6 +478,36 @@
       "url": "https://www.piaoniu.com/activity/791106"
     },
     {
+      "id": "pn_790923",
+      "name": "《2027跨年演唱会》流行金曲Live现场一一淄博站",
+      "city": "淄博",
+      "province": "山东",
+      "time": "2026.12.31 - 2027.01.01",
+      "venue": "淄博剧院",
+      "price": "",
+      "status": "已售罄",
+      "img": "https://img.piaoniu.com/mtl/default/img/2026/10/30/dTCDJ2pfwh_.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/790923"
+    },
+    {
+      "id": "pn_789796",
+      "name": "ONER「极尽声色」巡回演唱会&mdash;&mdash;来青岛吃顿好的",
+      "city": "青岛",
+      "province": "山东",
+      "time": "2027.01.01-01.02",
+      "venue": "青岛市民健身中心体育馆",
+      "price": "¥779起",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/poster/b95501e8c99d13fba875e20a5353309e9e6a8434.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/789796"
+    },
+    {
       "id": "pn_790046",
       "name": "付豪《当故事 到后来》巡回演唱会",
       "city": "太原",
@@ -462,21 +523,6 @@
       "url": "https://www.piaoniu.com/activity/790046"
     },
     {
-      "id": "pn_786731",
-      "name": "声声不息&middot;港乐经典金曲演唱会 佛山站",
-      "city": "佛山",
-      "province": "广东",
-      "time": "",
-      "venue": "",
-      "price": "¥170起",
-      "status": "在售",
-      "img": "https://img.piaoniu.com/mtl/default/img/2026/9/28/KrrYK7MNHS_.png",
-      "artist": "",
-      "category": "演唱会",
-      "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/786731"
-    },
-    {
       "id": "pn_788220",
       "name": "致敬传奇&middot;光辉岁月&mdash;&mdash;纪念BEYOND经典金曲演唱会 佛山站",
       "city": "佛山",
@@ -490,6 +536,21 @@
       "category": "演唱会",
       "source": "票牛网",
       "url": "https://www.piaoniu.com/activity/788220"
+    },
+    {
+      "id": "pn_786731",
+      "name": "声声不息&middot;港乐经典金曲演唱会 佛山站",
+      "city": "佛山",
+      "province": "广东",
+      "time": "",
+      "venue": "",
+      "price": "¥170起",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/mtl/default/img/2026/9/28/KrrYK7MNHS_.png",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/786731"
     },
     {
       "id": "pn_790130",
@@ -513,7 +574,7 @@
       "province": "广东",
       "time": "2026.12.31 19:30",
       "venue": "佛山市南海区体育中心体育场",
-      "price": "¥814起",
+      "price": "¥813起",
       "status": "在售",
       "img": "https://img.piaoniu.com/poster/f4c4a5fec53dfdd56b4678223033687445c3c89b.jpg",
       "artist": "",
@@ -627,6 +688,21 @@
       "url": "https://www.piaoniu.com/activity/787657"
     },
     {
+      "id": "pn_792562",
+      "name": "檀健次2027「坐标之外」个人巡回演唱会",
+      "city": "深圳",
+      "province": "广东",
+      "time": "2027.01.22 - 01.23",
+      "venue": "深圳大运中心体育馆",
+      "price": "",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/poster/480dbc27e86556d37659575551e667d58a05a62d.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/792562"
+    },
+    {
       "id": "pn_787489",
       "name": "王嘉尔 JACKSON WANG MAGICMAN 2 WORLD TOUR2025-2027",
       "city": "深圳",
@@ -655,21 +731,6 @@
       "category": "演唱会",
       "source": "票牛网",
       "url": "https://www.piaoniu.com/activity/789610"
-    },
-    {
-      "id": "pn_790684",
-      "name": "钟嘉欣Remember『记得』2026一2027湛江跨年演唱会",
-      "city": "湛江",
-      "province": "广东",
-      "time": "2026.12.31 21:30",
-      "venue": "湛江体育中心体育馆",
-      "price": "¥452起",
-      "status": "在售",
-      "img": "https://img.piaoniu.com/poster/c5382ca1357e7e9bda45f9354330afc4cc767753.jpg",
-      "artist": "",
-      "category": "演唱会",
-      "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/790684"
     },
     {
       "id": "pn_788303",
@@ -762,21 +823,6 @@
       "url": "https://www.piaoniu.com/activity/790753"
     },
     {
-      "id": "pn_791247",
-      "name": "栖霞山&middot;银河左岸跨年音乐节",
-      "city": "南京",
-      "province": "江苏",
-      "time": "2026.12.31 14:30",
-      "venue": "南京栖霞山&middot;银河左岸音乐节",
-      "price": "¥443起",
-      "status": "在售",
-      "img": "https://img.piaoniu.com/poster/3faba404a0bdacee5769b932096dbd267af58903.jpg",
-      "artist": "",
-      "category": "演唱会",
-      "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/791247"
-    },
-    {
       "id": "pn_792034",
       "name": "1月3日「同歌」国潮演唱会2027&middot;南京新春音乐盛典",
       "city": "南京",
@@ -837,19 +883,19 @@
       "url": "https://www.piaoniu.com/activity/791947"
     },
     {
-      "id": "pn_790239",
-      "name": "胡彦斌2026「是一场烟火&bull; 刹那」巡回演唱会",
-      "city": "常州",
+      "id": "pn_792256",
+      "name": "檀健次巡回演唱会南京站",
+      "city": "南京",
       "province": "江苏",
-      "time": "2026.12.31 20:45",
-      "venue": "新龙湖演艺中心",
-      "price": "¥698起",
+      "time": "场次待定",
+      "venue": "场馆待定",
+      "price": "¥100起",
       "status": "在售",
-      "img": "https://img.piaoniu.com/my_file/fb13f264-1ae1-482b-bd43-e8e6e0cf9505.jpg",
+      "img": "https://img.piaoniu.com/poster/2658c6c83c80e30ecc7bf4b6eb5803ee34bc7814.jpg",
       "artist": "",
       "category": "演唱会",
       "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/790239"
+      "url": "https://www.piaoniu.com/activity/792256"
     },
     {
       "id": "pn_790554",
@@ -1362,34 +1408,19 @@
       "url": "https://www.piaoniu.com/activity/791281"
     },
     {
-      "id": "pn_790712",
-      "name": "华流时代超级演唱会",
+      "id": "pn_791575",
+      "name": "【第25小时】跨年演唱会-千禧年起历年金曲串烧&amp;2027跨年倒计时（金华站）",
       "city": "金华",
       "province": "浙江",
-      "time": "2027.01.03 17:30",
-      "venue": "义乌梅湖体育中心(体育场)",
-      "price": "¥352起",
+      "time": "2026.12.31 19:30",
+      "venue": "金华之光文化剧场",
+      "price": "¥200起",
       "status": "在售",
-      "img": "https://img.piaoniu.com/mtl/default/img/2026/11/15/NRPyMXWzes_.jpg",
+      "img": "https://img.piaoniu.com/my_file/efcb0d2b-406d-4e5d-b703-1b66b18d1a4a.jpg",
       "artist": "",
       "category": "演唱会",
       "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/790712"
-    },
-    {
-      "id": "pn_791085",
-      "name": "薛之谦&ldquo;万兽之王&rdquo;巡回演唱会",
-      "city": "三亚",
-      "province": "海南",
-      "time": "2027.01.09 - 01.10",
-      "venue": "三亚市体育中心白鹭体育场",
-      "price": "¥637起",
-      "status": "在售",
-      "img": "https://img.piaoniu.com/my_file/c72e4364-ab5f-46b4-bcb1-f05356b29b26.jpg",
-      "artist": "",
-      "category": "演唱会",
-      "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/791085"
+      "url": "https://www.piaoniu.com/activity/791575"
     },
     {
       "id": "pn_790912",
@@ -1572,6 +1603,21 @@
       "url": "https://www.piaoniu.com/activity/791153"
     },
     {
+      "id": "pn_791170",
+      "name": "XMASwu吴骜《Chapter.2: WU》2026巡演 厦门站",
+      "city": "厦门",
+      "province": "福建",
+      "time": "2027.01.16 20:00",
+      "venue": "厦门Ovogo旺来现场",
+      "price": "¥225起",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/my_file/6f77db4a-a5d3-487a-b94d-973d496916b7.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/791170"
+    },
+    {
       "id": "pn_790381",
       "name": "王嘉尔 JACKSON WANG MAGICMAN 2 WORLD TOUR2025-2027",
       "city": "厦门",
@@ -1660,6 +1706,21 @@
       "category": "演唱会",
       "source": "票牛网",
       "url": "https://www.piaoniu.com/activity/790852"
+    },
+    {
+      "id": "pn_792402",
+      "name": "看点音乐 巅峰之夜超级演唱会",
+      "city": "贵阳",
+      "province": "贵州",
+      "time": "2027.01.10 19:00",
+      "venue": "兴义市体育中心体育场",
+      "price": "¥329起",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/poster/821f927a209c4c099f72ed19f906e043be6b75bf.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/792402"
     },
     {
       "id": "pn_791562",
@@ -1782,21 +1843,6 @@
       "url": "https://www.piaoniu.com/activity/776804"
     },
     {
-      "id": "pn_791892",
-      "name": "跨年演唱会-千禧年起历年金曲串烧&amp;2027跨年倒计时",
-      "city": "重庆",
-      "province": "重庆",
-      "time": "2026.12.31 - 2027.01.01",
-      "venue": "蜚声重庆 PHASE LIVEHOUSE",
-      "price": "¥219起",
-      "status": "在售",
-      "img": "https://img.piaoniu.com/poster/1c6b01729a4900e0f831b9d79619351a1129f457.jpg",
-      "artist": "",
-      "category": "演唱会",
-      "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/791892"
-    },
-    {
       "id": "pn_791835",
       "name": "迷你心 迷心冬季巡演",
       "city": "重庆",
@@ -1825,6 +1871,21 @@
       "category": "演唱会",
       "source": "票牛网",
       "url": "https://www.piaoniu.com/activity/790838"
+    },
+    {
+      "id": "pn_790839",
+      "name": "年度京味儿大戏&middot;老舍经典话剧《茶馆》专属版巡演 重庆站（大剧场）",
+      "city": "重庆",
+      "province": "重庆",
+      "time": "2027.01.31 19:30",
+      "venue": "重庆大剧院-大剧场",
+      "price": "¥55起",
+      "status": "在售",
+      "img": "https://img.piaoniu.com/my_file/33505b0b-4262-4dd4-9ed8-dc1ec896d5be.jpg",
+      "artist": "",
+      "category": "演唱会",
+      "source": "票牛网",
+      "url": "https://www.piaoniu.com/activity/790839"
     },
     {
       "id": "pn_792169",
@@ -1857,19 +1918,19 @@
       "url": "https://www.piaoniu.com/activity/766287"
     },
     {
-      "id": "pn_790075",
-      "name": "【第25小时】跨年演唱会-千禧年起历年金曲串烧西安站",
-      "city": "西安",
-      "province": "陕西",
-      "time": "",
-      "venue": "",
-      "price": "¥100起",
+      "id": "pn_792898",
+      "name": "黄丽玲演唱会重庆站",
+      "city": "重庆",
+      "province": "重庆",
+      "time": "场次待定",
+      "venue": "重庆奥体中心体育场",
+      "price": "¥30起",
       "status": "在售",
-      "img": "https://img.piaoniu.com/my_file/621def90-42f9-42a4-a791-fe1e2724a99c.jpg",
+      "img": "https://img.piaoniu.com/poster/a17dcca2319ba118b03dfc5b7940048e4a865e99.jpg",
       "artist": "",
       "category": "演唱会",
       "source": "票牛网",
-      "url": "https://www.piaoniu.com/activity/790075"
+      "url": "https://www.piaoniu.com/activity/792898"
     },
     {
       "id": "pn_791876",
